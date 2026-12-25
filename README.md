@@ -18,10 +18,23 @@ Thesis: **Security is not a model problem. It is a whole-pipeline problem.**
 7. Observability & Audit (관측·감사)
 8. Governance & Compliance (거버넌스·컴플라이언스)
 
-30 entries total. Clicking a stage node filters the grid; search and
-type chips (Tool / Framework / Skill / Standard) compose with it.
+42 entries total: Tool 17 · Framework 13 · Skill 6 · Standard 6.
+Clicking a stage node filters the grid; search and type chips
+(Tool / Framework / Skill / Standard, each showing its count) compose
+with it.
 
-## How entries were verified (2026-12-24)
+## How entries were verified (2026-12-24, expanded 2026-12-25)
+
+- 2026-12-25 expansion added 12 entries to strengthen the Skill,
+  Framework, and Standard types: skills — Trail of Bits Skills,
+  mukul975 Cybersecurity Skills (community, not Anthropic-affiliated),
+  BagelHole DevOps & Security Agent Skills, agent-redteam,
+  UnitOneAI SecuritySkills; frameworks — Google SAIF, OWASP AI
+  Exchange, CSA AI Controls Matrix (AICM), Databricks DASF;
+  standards — NIST AI 600-1, ISO/IEC 23894:2023, NIST SP 800-218A.
+  Each was verified against its official repo/site that day; social
+  search surfaced none of the new entries by name, so all carry a
+  "Web" source note.
 
 - Social search (Instagram/Facebook/Threads) for AI-security tool posts.
   Only entries actually surfaced there carry a "Social" source note
