@@ -18,12 +18,38 @@ Thesis: **Security is not a model problem. It is a whole-pipeline problem.**
 7. Observability & Audit (관측·감사)
 8. Governance & Compliance (거버넌스·컴플라이언스)
 
-44 entries total: Tool 17 · Framework 13 · Skill 8 · Standard 6.
+60 entries total: Tool 19 · Framework 13 · Skill 22 · Standard 6.
 Clicking a stage node filters the grid; search and type chips
 (Tool / Framework / Skill / Standard, each showing its count) compose
 with it.
 
 ## How entries were verified (2026-12-24, expanded 2026-12-25/26)
+
+- 2026-12-26 skill sweep (CK asked for the many AI-security skills
+  circulating on LinkedIn/Threads): searched social feeds
+  (Threads/Instagram/Facebook) with queries like "AI security skill
+  Claude Code", "pentest agent skill", "AI 레드팀 스킬", plus web
+  search restricted to linkedin.com posts and general GitHub skill
+  collections. Added 16 entries (14 Skill, 2 Tool): tm_skills,
+  VibeSec-Skill, Ghost Security Skills, Semgrep Skills, gmh5225
+  awesome-ai-security skills, Mindgard ai-ide-skills, NVIDIA
+  SkillSpector (Tool), Cisco AI Defense Skill Scanner (Tool),
+  Eyadkelleh llm-testing, Masriyan Claude-Code-CyberSecurity-Skill,
+  Claude-BugHunter, claude-red, Superagent Security Skills, Elastic
+  Agent Skills, Netflix Railguard, grcskills. Source badges: "Social"
+  only where a Threads/Instagram/Facebook post actually named it
+  (VibeSec, Ghost, Semgrep, Mindgard, SkillSpector, Claude-BugHunter,
+  claude-red, Railguard — several via posts sharing the
+  Awesome-AI-Security-Skills list); "LinkedIn" only where a LinkedIn
+  post naming it surfaced in search (Masriyan collection); the rest
+  "Web". Every entry verified against its official repo/site that
+  day; skill counts in descriptions are the projects' own claims or
+  omitted. Dropped: Strix/Shannon/PentAGI/HexStrike/PentestGPT (agent
+  tools/frameworks, not SKILL.md skills), Anthropic
+  claude-code-security-review (GitHub Action, not a skill; the
+  security-guidance plugin is a plugin, not SKILL.md), Awesome lists
+  themselves (catalogs, not installable skills), and candidates from
+  one search result that failed a safety check (not used).
 
 - 2026-12-26 added two Skill entries at CK's prompting, both verified
   against their official repos that day: Cloudflare's security-audit
@@ -45,9 +71,9 @@ with it.
   "Web" source note.
 
 - Social search (Instagram/Facebook/Threads) for AI-security tool posts.
-  Only entries actually surfaced there carry a "Social" source note
-  (promptfoo, DeepEval/DeepTeam). LinkedIn was not directly searchable
-  with the available tooling, so no LinkedIn sourcing is claimed.
+  Only entries actually surfaced there carry a "Social" source note.
+  LinkedIn sourcing is claimed only where a LinkedIn post naming the
+  entry surfaced in web search (see the 2026-12-26 sweep note).
 - Every other entry was verified on the open web against its official
   repository or site; the card link is that official URL, copied from
   search results, never guessed.
