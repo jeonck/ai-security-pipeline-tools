@@ -18,12 +18,20 @@ Thesis: **Security is not a model problem. It is a whole-pipeline problem.**
 7. Observability & Audit (관측·감사)
 8. Governance & Compliance (거버넌스·컴플라이언스)
 
-42 entries total: Tool 17 · Framework 13 · Skill 6 · Standard 6.
+44 entries total: Tool 17 · Framework 13 · Skill 8 · Standard 6.
 Clicking a stage node filters the grid; search and type chips
 (Tool / Framework / Skill / Standard, each showing its count) compose
 with it.
 
-## How entries were verified (2026-12-24, expanded 2026-12-25)
+## How entries were verified (2026-12-24, expanded 2026-12-25/26)
+
+- 2026-12-26 added two Skill entries at CK's prompting, both verified
+  against their official repos that day: Cloudflare's security-audit
+  skill (github.com/cloudflare/security-audit-skill, official SKILL.md
+  audit harness) and Alibaba Open Code Review
+  (github.com/alibaba/open-code-review, Apache-2.0; ocr CLI shipping
+  official SKILL.md skills in native and delegate modes). Both carry a
+  "Web" source note.
 
 - 2026-12-25 expansion added 12 entries to strengthen the Skill,
   Framework, and Standard types: skills — Trail of Bits Skills,
