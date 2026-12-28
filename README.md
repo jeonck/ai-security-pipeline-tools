@@ -18,12 +18,18 @@ Thesis: **Security is not a model problem. It is a whole-pipeline problem.**
 7. Observability & Audit (관측·감사)
 8. Governance & Compliance (거버넌스·컴플라이언스)
 
-60 entries total: Tool 19 · Framework 13 · Skill 22 · Standard 6.
+61 entries total: Tool 20 · Framework 13 · Skill 22 · Standard 6.
 Clicking a stage node filters the grid; search and type chips
 (Tool / Framework / Skill / Standard, each showing its count) compose
 with it.
 
-## How entries were verified (2026-12-24, expanded 2026-12-25/26)
+## How entries were verified (2026-12-24, expanded 2026-12-25/26, +1 on 2026-12-28)
+
+- 2026-12-28: HexStrike AI added as a Tool (stage 6) at CK's request,
+  from a LinkedIn post by Stanislav Beliaev. It had been excluded in
+  the 2026-12-26 sweep as an agent-execution tool rather than a
+  SKILL.md skill; the page already carries Tools, so it now sits with
+  them. Repo verified: github.com/0x4m4/hexstrike-ai, MIT, ~17k stars.
 
 - 2026-12-26 skill sweep (CK asked for the many AI-security skills
   circulating on LinkedIn/Threads): searched social feeds
