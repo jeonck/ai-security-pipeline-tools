@@ -46,14 +46,14 @@ footer{color:var(--muted);font-size:14px}
 <script>
 const COLORS=["#7dd3fc","#86efac","#fca5a5","#fcd34d","#c4b5fd","#f9a8d4","#67e8f9","#fdba74"];
 const STAGES=[
-{en:"Design & Threat Modeling",ko:"설계·위협 모델링",d:{en:"Name the attacks before you build the feature.",ko:"기능을 만들기 전에 공격부터 이름 붙인다."},ck:{en:"CK's stack: OWASP AI project mapping as the design checklist.",ko:"CK 스택: OWASP AI 프로젝트 매핑을 설계 체크리스트로."}},
-{en:"Data & Training",ko:"데이터·학습",d:{en:"Poisoned data and malicious model files enter here.",ko:"오염된 데이터와 악성 모델 파일이 여기서 들어온다."},ck:{en:"CK's stack: PII masking before data reaches a model; a local skill wraps Alibaba open-code-review for diff reviews.",ko:"CK 스택: 데이터가 모델에 닿기 전 PII 마스킹; Alibaba open-code-review를 감싼 로컬 스킬로 diff 리뷰."}},
-{en:"Input & Prompt Defense",ko:"입력·프롬프트 방어",d:{en:"Untrusted text tries to become instructions.",ko:"신뢰할 수 없는 텍스트가 지시로 변하려 한다."},ck:{en:"CK's stack: retrieved/tool text is data, never orders.",ko:"CK 스택: 검색·도구 텍스트는 명령이 아니라 데이터."}},
-{en:"Agent & Tool Execution",ko:"에이전트·도구 실행",d:{en:"The model can act — permissions become the security boundary.",ko:"모델이 행동하면 권한이 보안 경계가 된다."},ck:{en:"CK's stack: AG-UI component catalog + approval gates before actions.",ko:"CK 스택: AG-UI 컴포넌트 카탈로그 + 실행 전 승인 게이트."}},
-{en:"Output Validation",ko:"출력 검증",d:{en:"Model output is untrusted input to the next system.",ko:"모델 출력은 다음 시스템에게 신뢰할 수 없는 입력이다."},ck:{en:"CK's stack: PII masking patterns on the way out too.",ko:"CK 스택: 나가는 길목에도 PII 마스킹 패턴."}},
-{en:"Eval & Red Teaming",ko:"평가·레드팀",d:{en:"Break it in CI, not in production.",ko:"운영이 아니라 CI에서 깨뜨려 본다."},ck:{en:"CK's stack: evals as SLOs, security metrics as release gates.",ko:"CK 스택: 보안 지표를 릴리스 게이트로 삼는 eval SLO."}},
-{en:"Observability & Audit",ko:"관측·감사",d:{en:"If you cannot replay it, you cannot defend it.",ko:"재생할 수 없으면 방어할 수도 없다."},ck:{en:"CK's stack: CTI ontology-drift work — watch meaning drift in traces.",ko:"CK 스택: CTI 온톨로지 드리프트 — 트레이스의 의미 표류 감시."}},
-{en:"Governance & Compliance",ko:"거버넌스·컴플라이언스",d:{en:"Evidence, ownership, and law — not slideware.",ko:"증거·책임·법규. 슬라이드웨어가 아니다."},ck:{en:"CK's stack: audit-grade evidence trails from platform operations.",ko:"CK 스택: 플랫폼 운영에서 온 감사 수준 증거 체계."}}];
+{en:"Design & Threat Modeling",ko:"설계·위협 모델링",d:{en:"Name the attacks before you build the feature.",ko:"기능을 만들기 전에 공격부터 이름 붙인다."},ck:{en:"OWASP AI project mapping as the design checklist.",ko:"OWASP AI 프로젝트 매핑을 설계 체크리스트로."}},
+{en:"Data & Training",ko:"데이터·학습",d:{en:"Poisoned data and malicious model files enter here.",ko:"오염된 데이터와 악성 모델 파일이 여기서 들어온다."},ck:{en:"PII masking before data reaches a model; a local skill wraps Alibaba open-code-review for diff reviews.",ko:"데이터가 모델에 닿기 전 PII 마스킹; Alibaba open-code-review를 감싼 로컬 스킬로 diff 리뷰."}},
+{en:"Input & Prompt Defense",ko:"입력·프롬프트 방어",d:{en:"Untrusted text tries to become instructions.",ko:"신뢰할 수 없는 텍스트가 지시로 변하려 한다."},ck:{en:"Retrieved/tool text is data, never orders.",ko:"검색·도구 텍스트는 명령이 아니라 데이터."}},
+{en:"Agent & Tool Execution",ko:"에이전트·도구 실행",d:{en:"The model can act — permissions become the security boundary.",ko:"모델이 행동하면 권한이 보안 경계가 된다."},ck:{en:"AG-UI component catalog + approval gates before actions.",ko:"AG-UI 컴포넌트 카탈로그 + 실행 전 승인 게이트."}},
+{en:"Output Validation",ko:"출력 검증",d:{en:"Model output is untrusted input to the next system.",ko:"모델 출력은 다음 시스템에게 신뢰할 수 없는 입력이다."},ck:{en:"PII masking patterns on the way out too.",ko:"나가는 길목에도 PII 마스킹 패턴."}},
+{en:"Eval & Red Teaming",ko:"평가·레드팀",d:{en:"Break it in CI, not in production.",ko:"운영이 아니라 CI에서 깨뜨려 본다."},ck:{en:"Evals as SLOs, security metrics as release gates.",ko:"보안 지표를 릴리스 게이트로 삼는 eval SLO."}},
+{en:"Observability & Audit",ko:"관측·감사",d:{en:"If you cannot replay it, you cannot defend it.",ko:"재생할 수 없으면 방어할 수도 없다."},ck:{en:"CTI ontology-drift work — watch meaning drift in traces.",ko:"CTI 온톨로지 드리프트 — 트레이스의 의미 표류 감시."}},
+{en:"Governance & Compliance",ko:"거버넌스·컴플라이언스",d:{en:"Evidence, ownership, and law — not slideware.",ko:"증거·책임·법규. 슬라이드웨어가 아니다."},ck:{en:"Audit-grade evidence trails from platform operations.",ko:"플랫폼 운영에서 온 감사 수준 증거 체계."}}];
 const E=(s,n,t,u,src,en,ko,x,y)=>({s,n,t,u,src,en,ko,x,y});
 const ENTRIES=[
 E(0,"OWASP Top 10 for LLM Applications","Standard","https://genai.owasp.org/llm-top-10/","Web","Ranked catalogue of critical LLM app risks; prompt injection is #1.","LLM 앱 핵심 위험 순위 목록. 1위는 프롬프트 인젝션.","Design review walks LLM01–LLM10 and finds the support bot can issue refunds with no approval — caught on paper.","설계 리뷰에서 LLM01–10을 훑다가 승인 없이 환불 가능한 봇 구조를 발견한다."),
